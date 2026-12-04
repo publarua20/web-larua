@@ -657,5 +657,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
 })();
 </script>
 
+{% if site.goatcounter != "" %}<script data-goatcounter="https://{{ site.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me"]');if(a&&window.goatcounter&&goatcounter.count){goatcounter.count({path:'clic-whatsapp',title:'Clic en WhatsApp',event:true})}});</script>{% endif %}
 </body>
 </html>

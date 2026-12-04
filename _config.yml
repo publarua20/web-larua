@@ -9,3 +9,5 @@ plugins:
 exclude:
   - README.md
   - .pages.yml
+# Estadísticas sin cookies (GoatCounter). Poner el código de la cuenta, p. ej. "publarua". Vacío = desactivado.
+goatcounter: ""

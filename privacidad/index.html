@@ -13,7 +13,7 @@ title: Política de privacidad
 <li><b>Correo:</b> <a href="mailto:{{ L.email }}">{{ L.email }}</a></li>
 </ul>
 <h2>Qué datos tratamos</h2>
-<p>Esta web no tiene formularios ni registro de usuarios, y no usa cookies ni herramientas de seguimiento. Solo tratamos los datos que tú nos das cuando nos escribes por WhatsApp o por correo: tu nombre, tu teléfono o correo y lo que nos cuentes en el mensaje (por ejemplo, el día y el número de personas de una reserva).</p>
+<p>Esta web no tiene formularios ni registro de usuarios, y no usa cookies ni herramientas de seguimiento.{% if site.goatcounter != "" %} Solo contamos las visitas de forma anónima y agregada con GoatCounter, que no identifica a nadie.{% endif %} Solo tratamos los datos que tú nos das cuando nos escribes por WhatsApp o por correo: tu nombre, tu teléfono o correo y lo que nos cuentes en el mensaje (por ejemplo, el día y el número de personas de una reserva).</p>
 <h2>Para qué los usamos</h2>
 <p>Para responder a tu consulta y, si nos pides una reserva o celebración, para organizarla. No usamos tus datos para enviarte publicidad ni los cedemos a nadie con ese fin.</p>
 <h2>Base legal</h2>
@@ -25,7 +25,8 @@ title: Política de privacidad
 <ul>
 <li><b>WhatsApp (Meta Platforms Ireland)</b>, si nos escribes por WhatsApp.</li>
 <li><b>DonDominio (España)</b>, que gestiona nuestro correo electrónico.</li>
-<li><b>GitHub (GitHub Inc., EE. UU.)</b>, que aloja esta web y puede registrar tu dirección IP por motivos técnicos y de seguridad.</li>
+{% if site.goatcounter != "" %}<li><b>GoatCounter</b>, para contar visitas de forma anónima, sin cookies y sin guardar direcciones IP.</li>
+{% endif %}<li><b>GitHub (GitHub Inc., EE. UU.)</b>, que aloja esta web y puede registrar tu dirección IP por motivos técnicos y de seguridad.</li>
 </ul>
 <p>Algunos de estos proveedores pueden tratar datos fuera del Espacio Económico Europeo. Lo hacen con las garantías del RGPD, como el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo de la Comisión Europea.</p>
 <h2>Tus derechos</h2>
