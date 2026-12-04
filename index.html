@@ -209,6 +209,7 @@ section{padding-block:104px;position:relative}
 .tel{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:12px 18px;margin-top:34px;color:var(--muted)}
 .tel strong{font-family:var(--display);font-size:1.5rem;letter-spacing:.08em;font-weight:400;color:var(--ink);user-select:all;font-variant-numeric:tabular-nums}
 .copy{background:none;border:1px solid var(--line);color:var(--muted);font-family:var(--display);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;padding:8px 14px 6px;border-radius:999px;cursor:pointer}
+.tel.mail{margin-top:12px}.tel.mail a{font-family:var(--display);font-size:1.15rem;letter-spacing:.06em;color:var(--gold-hi);text-decoration:none;user-select:all}.tel.mail a:hover{text-decoration:underline}
 .copy:hover{border-color:var(--gold);color:var(--gold)}
 @media (max-width:860px){.cel{grid-template-columns:1fr}}
 
@@ -254,7 +255,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BarOrPub","name":"Pub La Rúa","slogan":"Desconecta. Canta. Brinda.",
 "image":"{{ '/assets/logo-completo.png' | absolute_url }}","url":"{{ '/' | absolute_url }}",
-"telephone":"+34{{ site.data.contacto.whatsapp | remove: ' ' }}",
+"telephone":"+34{{ site.data.contacto.whatsapp | remove: ' ' }}",{% if site.data.contacto.email != "" %}"email":"{{ site.data.contacto.email }}",{% endif %}
 "address":{"@type":"PostalAddress","streetAddress":"{{ site.data.contacto.direccion }}","addressLocality":"Castro Urdiales","postalCode":"39700","addressRegion":"Cantabria","addressCountry":"ES"},
 "sameAs":["https://www.instagram.com/{{ site.data.contacto.instagram }}/"{% if site.data.contacto.facebook != "" %},"{{ site.data.contacto.facebook }}"{% endif %}],
 "openingHoursSpecification":[{% for x in site.data.horario.dias %}{"@type":"OpeningHoursSpecification","dayOfWeek":"{% case x.dia %}{% when 'Lunes' %}Monday{% when 'Martes' %}Tuesday{% when 'Miércoles' %}Wednesday{% when 'Jueves' %}Thursday{% when 'Viernes' %}Friday{% when 'Sábado' %}Saturday{% else %}Sunday{% endcase %}","opens":"{{ x.abre }}","closes":"{{ x.cierra }}"}{% unless forloop.last %},{% endunless %}{% endfor %}],
@@ -428,6 +429,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
         </article>
       </div>
       <div class="tel">WhatsApp de reservas <strong id="num">{{ site.data.contacto.whatsapp }}</strong><button class="copy" id="copiar" type="button">Copiar</button></div>
+      {% if site.data.contacto.email != "" %}<div class="tel mail">Consultas por correo <a href="mailto:{{ site.data.contacto.email }}">{{ site.data.contacto.email }}</a></div>{% endif %}
     </div>
   </section>
 
@@ -452,7 +454,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
   <div class="wrap">
     <div class="f-brand">
       <img src="{{ '/assets/logo-simbolo.png' | relative_url }}" alt="">
-      <div>Pub La Rúa<small>Desconecta. Canta. Brinda. · Desde 2020</small></div>
+      <div>Pub La Rúa<small>Desconecta. Canta. Brinda. · Desde 2020{% if site.data.contacto.email != "" %}<br><a href="mailto:{{ site.data.contacto.email }}" style="color:inherit">{{ site.data.contacto.email }}</a>{% endif %}</small></div>
     </div>
     <div class="social" style="display:flex;gap:10px;flex-wrap:wrap">
       <a href="https://www.instagram.com/{{ site.data.contacto.instagram }}/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>Instagram</a>

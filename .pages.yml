@@ -82,6 +82,7 @@ content:
     path: _data/contacto.yml
     fields:
       - { name: whatsapp, label: WhatsApp, type: string }
+      - { name: email, label: Correo para clientes, type: string }
       - { name: direccion, label: Dirección, type: string }
       - { name: ciudad, label: Código postal y ciudad, type: string }
       - { name: provincia, label: Provincia, type: string }
