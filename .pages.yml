@@ -88,3 +88,15 @@ content:
       - { name: provincia, label: Provincia, type: string }
       - { name: instagram, label: Usuario de Instagram (sin @), type: string }
       - { name: facebook, label: Enlace de Facebook, type: string }
+  - name: preguntas
+    label: Preguntas frecuentes
+    type: file
+    path: _data/preguntas.yml
+    fields:
+      - name: lista
+        label: Preguntas
+        type: object
+        list: true
+        fields:
+          - { name: pregunta, label: Pregunta, type: string }
+          - { name: respuesta, label: Respuesta, type: text }
