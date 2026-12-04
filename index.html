@@ -8,10 +8,19 @@ layout: null
 {% if site.en_construccion %}<meta name="robots" content="noindex">{% endif %}
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Pub La Rúa · Karaoke, copas y arcade en Castro Urdiales</title>
-<link rel="icon" type="image/png" href="{{ '/assets/logo-simbolo.png' | relative_url }}">
+<link rel="icon" type="image/png" href="{{ '/assets/favicon.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+<meta name="theme-color" content="#1b2142">
 <meta property="og:title" content="Pub La Rúa · Castro Urdiales">
 <meta property="og:description" content="Desconecta. Canta. Brinda. Copas, cerveza, karaoke, arcade y futbolín en el centro de Castro Urdiales.">
-<meta property="og:image" content="{{ '/assets/logo-completo.png' | absolute_url }}">
+<meta property="og:image" content="{{ '/assets/compartir.jpg' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pub La Rúa. Desconecta. Canta. Brinda.">
+<meta property="og:url" content="{{ '/' | absolute_url }}">
+<meta property="og:site_name" content="Pub La Rúa">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{{ '/assets/compartir.jpg' | absolute_url }}">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta name="description" content="Pub de copas, cerveza, karaoke, arcade y futbolín en el centro de Castro Urdiales. Abierto viernes, sábado y domingo. Reservas para grupos por WhatsApp.">
@@ -254,7 +263,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"BarOrPub","name":"Pub La Rúa","slogan":"Desconecta. Canta. Brinda.",
-"image":"{{ '/assets/logo-completo.png' | absolute_url }}","url":"{{ '/' | absolute_url }}",
+"image":"{{ '/assets/compartir.jpg' | absolute_url }}","logo":"{{ '/assets/apple-touch-icon.png' | absolute_url }}","url":"{{ '/' | absolute_url }}",
 "telephone":"+34{{ site.data.contacto.whatsapp | remove: ' ' }}",{% if site.data.contacto.email != "" %}"email":"{{ site.data.contacto.email }}",{% endif %}
 "address":{"@type":"PostalAddress","streetAddress":"{{ site.data.contacto.direccion }}","addressLocality":"Castro Urdiales","postalCode":"39700","addressRegion":"Cantabria","addressCountry":"ES"},
 "sameAs":["https://www.instagram.com/{{ site.data.contacto.instagram }}/"{% if site.data.contacto.facebook != "" %},"{{ site.data.contacto.facebook }}"{% endif %}],
