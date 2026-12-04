@@ -8,7 +8,7 @@ title: Política de privacidad
 <h2>Responsable</h2>
 <ul class="ficha">
 <li><b>Responsable:</b> {{ L.titular }} (Pub La Rúa)</li>
-<li><b>NIF:</b> {{ L.nif }}</li>
+<li><b>{% if L.nif contains "B" or L.nif contains "A" %}CIF{% else %}NIF{% endif %}:</b> {{ L.nif }}</li>
 <li><b>Domicilio:</b> {{ L.domicilio }}</li>
 <li><b>Correo:</b> <a href="mailto:{{ L.email }}">{{ L.email }}</a></li>
 </ul>

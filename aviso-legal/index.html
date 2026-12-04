@@ -7,7 +7,7 @@ title: Aviso legal
 <p>En cumplimiento del artículo 10 de la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), estos son los datos del titular de esta web:</p>
 <ul class="ficha">
 <li><b>Titular:</b> {{ L.titular }}</li>
-<li><b>NIF:</b> {{ L.nif }}</li>
+<li><b>{% if L.nif contains "B" or L.nif contains "A" %}CIF{% else %}NIF{% endif %}:</b> {{ L.nif }}</li>
 <li><b>Domicilio:</b> {{ L.domicilio }}</li>
 <li><b>Correo:</b> <a href="mailto:{{ L.email }}">{{ L.email }}</a></li>
 <li><b>Teléfono:</b> {{ site.data.contacto.whatsapp }}</li>

@@ -1,6 +1,6 @@
 # Datos del titular de la web (obligatorios por la LSSI). Mientras "titular" esté vacío no se muestran los enlaces legales.
-titular: ""
-nif: ""
+titular: "PUB LA RUA 2020, S.L."
+nif: "B01734904"
 domicilio: "Calle La Rúa, 20, 39700 Castro Urdiales (Cantabria)"
 email: "hola@publarua.es"
 # Solo si es una sociedad (S.L.): datos del Registro Mercantil
