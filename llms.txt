@@ -1,0 +1,18 @@
+---
+layout: null
+sitemap: false
+---
+# Pub La Rúa
+
+> Pub de copas y karaoke en el casco antiguo de Castro Urdiales (Cantabria, España), abierto desde 2020. Eslogan: "Desconecta. Canta. Brinda."
+
+- Dirección: {{ site.data.contacto.direccion }}, {{ site.data.contacto.ciudad }} ({{ site.data.contacto.provincia }}), a un paso del puerto.
+- Horario: {% for x in site.data.horario.dias %}{{ x.dia }} de {{ x.abre }} a {{ x.cierra }}{% unless forloop.last %}; {% endunless %}{% endfor %}.
+- Qué hay: copas (ginebras premium, gin tonic, ron, whisky, vodka), cerveza, vinos y cava, chupitos de la casa, bebidas sin alcohol, karaoke (los clientes eligen las canciones con el mando de la tele), máquinas arcade y futbolín.
+- Ideal para: grupos de amigos, cumpleaños, despedidas de soltero y soltera, y cenas o celebraciones de empresa.
+- Reservas para grupos: WhatsApp +34 {{ site.data.contacto.whatsapp }}. Correo: {{ site.data.contacto.email }}.
+- Cócteles: a partir de enero de 2027.
+- Instagram: https://www.instagram.com/{{ site.data.contacto.instagram }}/
+
+## Páginas
+- [Web de Pub La Rúa]({{ '/' | absolute_url }}): carta, horario, celebraciones, preguntas frecuentes y cómo llegar.
