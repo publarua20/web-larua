@@ -24,9 +24,7 @@ layout: null
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_ES">
 <meta name="description" content="Pub y bar de copas con karaoke, arcade y futbolín en el casco antiguo de Castro Urdiales (Cantabria). Gin tonic, cerveza y chupitos. Reserva tu cumpleaños o despedida por WhatsApp.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@200;300;400;600;700&family=Jost:wght@300;400;500&family=Press+Start+2P&display=swap">
+<link rel="stylesheet" href="{{ '/assets/fuentes/fuentes.css' | relative_url }}">
 <style>
 /* Layout: noche art déco en movimiento. Hero con el logo que se dibuja, cinta dorada, bento animado, horario como línea de tiempo */
 :root{
@@ -62,6 +60,9 @@ h1,h2,h3{font-family:var(--display);font-weight:300;text-wrap:balance;margin:0}
 .faq summary::after{content:"+";color:var(--gold);font-size:1.5rem;line-height:1;flex:none;transition:transform .3s var(--ease)}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq p{margin:0 0 20px;color:var(--muted);max-width:40em}
+footer .wrap.legal-links{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:6px 20px;padding-top:18px;margin-top:22px;border-top:1px solid var(--line);font-size:.8rem;color:var(--muted)}
+.legal-links a{color:var(--muted);text-decoration:none}.legal-links a:hover{color:var(--gold)}.legal-links span{margin-left:auto}
+@media (max-width:860px){.legal-links span{margin-left:0;width:100%}}
 .eyebrow{font-family:var(--display);font-size:.78rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:600}
 
 /* Barra superior */
@@ -536,6 +537,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
       {% if site.data.contacto.facebook != "" %}<a href="{{ site.data.contacto.facebook }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8Z"/></svg>Facebook</a>{% endif %}
     </div>
   </div>
+  {% if site.data.legal.titular != "" %}<div class="wrap legal-links"><a href="{{ '/aviso-legal/' | relative_url }}">Aviso legal</a><a href="{{ '/privacidad/' | relative_url }}">Privacidad</a><a href="{{ '/cookies/' | relative_url }}">Cookies</a><span>© {{ site.time | date: "%Y" }} {{ site.data.legal.titular }}</span></div>{% endif %}
 </footer>
 
 

@@ -100,3 +100,14 @@ content:
         fields:
           - { name: pregunta, label: Pregunta, type: string }
           - { name: respuesta, label: Respuesta, type: text }
+  - name: legal
+    label: Datos legales
+    type: file
+    path: _data/legal.yml
+    fields:
+      - { name: titular, label: "Titular (nombre y apellidos o razón social)", type: string }
+      - { name: nif, label: NIF o CIF, type: string }
+      - { name: domicilio, label: Domicilio, type: string }
+      - { name: email, label: Correo para temas legales, type: string }
+      - { name: registro, label: "Datos del Registro Mercantil (solo si es S.L.)", type: string }
+      - { name: actualizado, label: Fecha de última actualización, type: string }

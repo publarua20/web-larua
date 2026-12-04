@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>{{ page.title }} · Pub La Rúa</title>
+<meta name="robots" content="noindex,follow">
+<link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}">
+<meta name="theme-color" content="#1b2142">
+<link rel="stylesheet" href="{{ '/assets/fuentes/fuentes.css' | relative_url }}">
+<style>
+html,body{margin:0}
+body{background:#1b2142;color:#f1f2f8;font-family:"Jost",Arial,sans-serif;font-weight:300;font-size:17px;line-height:1.7}
+.w{max-width:760px;margin:0 auto;padding:28px max(20px,env(safe-area-inset-left)) 64px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-bottom:22px;border-bottom:1px solid #3f4880;margin-bottom:34px}
+.top a{color:#C9A54E;text-decoration:none;font-family:"Josefin Sans",sans-serif;letter-spacing:.22em;text-transform:uppercase;font-size:.78rem;font-weight:600}
+.top img{height:34px;display:block}
+h1,h2{font-family:"Josefin Sans",sans-serif;font-weight:300;margin:0}
+h1{font-size:clamp(2rem,6vw,2.8rem);line-height:1.1;margin-bottom:8px}
+h2{font-size:1.3rem;color:#C9A54E;font-weight:400;margin:34px 0 8px}
+p,li{color:#d5d8ea}
+a{color:#f0d58c}
+.act{color:#aeb4d4;font-size:.9rem;margin:0 0 10px}
+.ficha{list-style:none;padding:18px 22px;margin:18px 0;border:1px solid #3f4880;border-radius:16px;background:#262d55}
+.ficha li{padding:3px 0}
+.ficha b{font-weight:500;color:#f1f2f8}
+nav.legal{display:flex;flex-wrap:wrap;gap:6px 20px;margin-top:48px;padding-top:20px;border-top:1px solid #3f4880;font-size:.85rem}
+nav.legal a{color:#aeb4d4;text-decoration:none}
+</style></head><body><div class="w">
+<div class="top"><a href="{{ '/' | relative_url }}" aria-label="Volver a la web"><img src="{{ '/assets/logo-simbolo.png' | relative_url }}" alt=""></a><a href="{{ '/' | relative_url }}">← Volver a la web</a></div>
+<h1>{{ page.title }}</h1>
+<p class="act">Última actualización: {{ site.data.legal.actualizado }}</p>
+{{ content }}
+<nav class="legal"><a href="{{ '/aviso-legal/' | relative_url }}">Aviso legal</a><a href="{{ '/privacidad/' | relative_url }}">Privacidad</a><a href="{{ '/cookies/' | relative_url }}">Cookies</a></nav>
+</div></body></html>

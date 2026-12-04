@@ -1,0 +1,8 @@
+# Datos del titular de la web (obligatorios por la LSSI). Mientras "titular" esté vacío no se muestran los enlaces legales.
+titular: ""
+nif: ""
+domicilio: "Calle La Rúa, 20, 39700 Castro Urdiales (Cantabria)"
+email: "hola@publarua.es"
+# Solo si es una sociedad (S.L.): datos del Registro Mercantil
+registro: ""
+actualizado: "4 de diciembre de 2026"

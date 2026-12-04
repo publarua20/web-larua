@@ -1,0 +1,28 @@
+---
+layout: legal
+sitemap: false
+title: Aviso legal
+---
+{% assign L = site.data.legal %}
+<p>En cumplimiento del artículo 10 de la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), estos son los datos del titular de esta web:</p>
+<ul class="ficha">
+<li><b>Titular:</b> {{ L.titular }}</li>
+<li><b>NIF:</b> {{ L.nif }}</li>
+<li><b>Domicilio:</b> {{ L.domicilio }}</li>
+<li><b>Correo:</b> <a href="mailto:{{ L.email }}">{{ L.email }}</a></li>
+<li><b>Teléfono:</b> {{ site.data.contacto.whatsapp }}</li>
+{% if L.registro != "" %}<li><b>Datos registrales:</b> {{ L.registro }}</li>{% endif %}
+<li><b>Nombre comercial:</b> Pub La Rúa</li>
+</ul>
+<h2>Objeto</h2>
+<p>Esta web, publarua.es, informa sobre Pub La Rúa: qué ofrecemos, nuestra carta, horario y forma de contacto. No se vende nada a través de ella ni se cobran reservas.</p>
+<h2>Uso de la web</h2>
+<p>Quien visita la web se compromete a usarla de forma lícita y a no dañar su funcionamiento ni sus contenidos. La información de la carta, horarios y avisos puede cambiar sin previo aviso. Intentamos que esté siempre al día, pero si tienes dudas confírmalo con nosotros por WhatsApp.</p>
+<h2>Propiedad intelectual</h2>
+<p>El nombre, el logotipo, los textos, el diseño y las imágenes de esta web pertenecen al titular o se usan con permiso. No se pueden copiar, reproducir ni utilizar con fines comerciales sin autorización por escrito. Las marcas de bebidas que aparecen en la carta pertenecen a sus propietarios.</p>
+<h2>Enlaces a otras webs</h2>
+<p>La web enlaza con servicios externos como WhatsApp, Instagram, Facebook y Google Maps. No somos responsables de su contenido ni de sus políticas, que conviene consultar en cada servicio.</p>
+<h2>Responsabilidad</h2>
+<p>El titular no se hace responsable de los daños que pudieran derivarse de interrupciones del servicio, fallos técnicos o virus ajenos a su control, ni del mal uso que terceros hagan de la web.</p>
+<h2>Ley aplicable</h2>
+<p>Este aviso legal se rige por la legislación española. Para cualquier controversia, las partes se someten a los juzgados y tribunales que correspondan según la ley.</p>
