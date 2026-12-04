@@ -1,0 +1,11 @@
+# Horario. Hora de cierre después de medianoche: se escribe tal cual (por ejemplo 03:00).
+dias:
+  - dia: Viernes
+    abre: "18:00"
+    cierra: "03:00"
+  - dia: Sábado
+    abre: "17:00"
+    cierra: "04:00"
+  - dia: Domingo
+    abre: "17:00"
+    cierra: "23:00"

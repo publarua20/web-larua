@@ -1,0 +1,89 @@
+# Panel de edición (Pages CMS: https://app.pagescms.org)
+media:
+  input: assets/fotos
+  output: /assets/fotos
+content:
+  - name: avisos
+    label: Avisos
+    type: file
+    path: _data/avisos.yml
+    fields:
+      - name: lista
+        label: Avisos
+        type: object
+        list: true
+        fields:
+          - { name: texto, label: Texto del aviso, type: string }
+          - { name: activo, label: Mostrar en la web, type: boolean }
+  - name: horario
+    label: Horario
+    type: file
+    path: _data/horario.yml
+    fields:
+      - name: dias
+        label: Días de apertura
+        type: object
+        list: true
+        fields:
+          - name: dia
+            label: Día
+            type: select
+            options:
+              values: [Lunes, Martes, Miércoles, Jueves, Viernes, Sábado, Domingo]
+          - { name: abre, label: "Abre (HH:MM)", type: string }
+          - { name: cierra, label: "Cierra (HH:MM)", type: string }
+  - name: carta
+    label: Carta
+    type: file
+    path: _data/carta.yml
+    fields:
+      - name: secciones
+        label: Pestañas de la carta
+        type: object
+        list: true
+        fields:
+          - { name: nombre, label: Nombre de la pestaña, type: string }
+          - name: grupos
+            label: Grupos
+            type: object
+            list: true
+            fields:
+              - { name: titulo, label: Título del grupo, type: string }
+              - { name: nota, label: Nota (opcional), type: string }
+              - { name: productos, label: Productos, type: string, list: true }
+  - name: fotos
+    label: Fotos
+    type: file
+    path: _data/fotos.yml
+    fields:
+      - name: lista
+        label: Fotos de la galería
+        type: object
+        list: true
+        fields:
+          - { name: imagen, label: Foto, type: image }
+          - { name: texto, label: Descripción corta, type: string }
+  - name: textos
+    label: Textos
+    type: file
+    path: _data/textos.yml
+    fields:
+      - { name: entrada, label: Texto de entrada, type: text }
+      - { name: karaoke, label: Karaoke, type: text }
+      - { name: arcade, label: Arcade, type: text }
+      - { name: futbolin, label: Futbolín, type: text }
+      - { name: copas, label: Copas y cerveza, type: text }
+      - { name: grupos_carta, label: Línea para grupos (debajo de la carta), type: string }
+      - { name: cocteles_visible, label: Mostrar el bloque de cócteles, type: boolean }
+      - { name: cocteles_texto, label: Texto de cócteles, type: text }
+  - name: contacto
+    label: Contacto
+    type: file
+    path: _data/contacto.yml
+    fields:
+      - { name: whatsapp, label: WhatsApp, type: string }
+      - { name: direccion, label: Dirección, type: string }
+      - { name: ciudad, label: Código postal y ciudad, type: string }
+      - { name: provincia, label: Provincia, type: string }
+      - { name: instagram, label: Usuario de Instagram (sin @), type: string }
+      - { name: facebook, label: Enlace de Facebook, type: string }

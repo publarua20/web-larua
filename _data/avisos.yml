@@ -1,0 +1,4 @@
+# Avisos que salen arriba en la web. Solo se muestran los que están activos.
+lista:
+  - texto: "Este sábado cerramos a las 2:00"
+    activo: false
