@@ -2,8 +2,8 @@ title: Pub La Rúa
 description: Copas, cerveza, karaoke, arcade y futbolín en el centro de Castro Urdiales.
 lang: es
 # Mientras se termina el diseño, Google no la indexa. Cambiar a false al lanzar.
-en_construccion: true
-# url se rellena al conectar el dominio publarua.es
+en_construccion: false
+url: "https://publarua.es"
 plugins:
   - jekyll-sitemap
 exclude:
