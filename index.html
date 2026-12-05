@@ -147,10 +147,12 @@ section{padding-block:104px;position:relative}
 .f{grid-column:span 3}
 .c{grid-column:span 3}
 /* karaoke: ecualizador */
-.eq{position:absolute;inset:70px 30px auto 30px;height:190px;display:flex;align-items:flex-end;gap:7px}
+.k{justify-content:flex-start}
+.k h3{margin-top:auto}
+.eq{position:relative;height:190px;margin:46px 0 26px;display:flex;align-items:flex-end;gap:7px}
 .eq i{flex:1;background:linear-gradient(to top,var(--gold),var(--gold-hi));border-radius:4px 4px 0 0;height:30%;animation:eq 1.2s ease-in-out infinite alternate;opacity:.9}
 @keyframes eq{0%{height:12%}100%{height:var(--h,80%)}}
-.lyric{position:absolute;top:286px;left:30px;right:30px;font-family:var(--display);font-size:clamp(1.1rem,2vw,1.5rem);color:var(--muted);letter-spacing:.02em}
+.lyric{position:relative;margin-bottom:28px;font-family:var(--display);font-size:clamp(1.1rem,2vw,1.5rem);color:var(--muted);letter-spacing:.02em}
 .lyric em{font-style:normal;color:var(--gold-hi);background:linear-gradient(90deg,var(--gold-hi) 50%,var(--muted) 50%);background-size:200% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sing 3.2s linear infinite}
 @keyframes sing{0%{background-position:100% 0}80%,100%{background-position:0 0}}
 /* arcade */
@@ -171,7 +173,7 @@ section{padding-block:104px;position:relative}
 .bubbles i{position:absolute;bottom:-10px;width:var(--s,8px);height:var(--s,8px);border-radius:50%;border:1.5px solid var(--gold-hi);opacity:.7;left:var(--x,50%);animation:rise var(--d,5s) var(--dl,0s) linear infinite}
 @keyframes rise{to{transform:translateY(-260px)}}
 @media (max-width:960px){.bento{grid-template-columns:repeat(2,minmax(0,1fr))}.k{grid-column:span 2;min-height:420px}.a{grid-column:span 2;grid-row:auto;min-height:380px}.f,.c{grid-column:span 1}}
-@media (max-width:560px){.f,.c{grid-column:span 2}.f{padding-top:170px}.pitch{width:calc(100% - 48px);left:24px}.eq{height:150px}.lyric{top:240px}.k{min-height:400px}}
+@media (max-width:560px){.f,.c{grid-column:span 2}.f{padding-top:170px}.pitch{width:calc(100% - 48px);left:24px}.eq{height:150px}.k{min-height:400px}}
 
 /* Carta */
 .carta{background:var(--navy)}
