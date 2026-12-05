@@ -9,7 +9,6 @@ secciones:
           - "Marshall"
           - "Martin Miller's"
           - "Malfy"
-          - "Beefeater 24"
       - titulo: "Ginebras selección"
         nota: ""
         productos:
@@ -24,7 +23,6 @@ secciones:
         productos:
           - "Puerto de Indias"
           - "Beefeater"
-          - "Beefeater Pink"
           - "Tanqueray"
           - "Seagram's"
       - titulo: "Ron"
@@ -55,7 +53,6 @@ secciones:
           - "Absolut"
           - "Licor 43"
           - "Baileys"
-          - "Jägermeister con Red Bull"
   - nombre: "Cervezas"
     grupos:
       - titulo: "De grifo"
@@ -81,7 +78,6 @@ secciones:
           - "Verdejo"
           - "Albariño"
           - "Velmo crianza"
-          - "Moscato Libalis"
       - titulo: "Cava"
         nota: ""
         productos:
@@ -109,15 +105,6 @@ secciones:
           - "Tequila rosa"
           - "Fireball"
           - "Plata o Plomo"
-      - titulo: "De la casa"
-        nota: ""
-        productos:
-          - "Pitilingorri"
-          - "Demoda corazón"
-          - "Demoda melón"
-          - "Licor de hierbas"
-          - "Orujo"
-          - "Crema de orujo"
   - nombre: "Sin alcohol"
     grupos:
       - titulo: "Refrescos"
