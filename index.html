@@ -440,8 +440,8 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
       </div>
       <div class="carta-box">
         <div>
-          <div class="tabs" role="tablist" aria-label="Carta">{% for s in site.data.carta.secciones %}<button role="tab" id="t-{{ forloop.index }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="p-{{ forloop.index }}">{{ s.nombre }}</button>{% endfor %}</div>
-          {% for s in site.data.carta.secciones %}<div class="panel" id="p-{{ forloop.index }}" role="tabpanel" aria-labelledby="t-{{ forloop.index }}"{% unless forloop.first %} hidden{% endunless %}><div class="grps">{% for g in s.grupos %}<div class="grp"><h3>{{ g.titulo }}</h3>{% if g.nota and g.nota != "" %}<p>{{ g.nota }}</p>{% endif %}<ul>{% for p in g.productos %}<li>{{ p }}</li>{% endfor %}</ul></div>{% endfor %}</div></div>
+          {% assign secs = site.data.carta.secciones | where_exp: "s", "s.oculta != true" %}<div class="tabs" role="tablist" aria-label="Carta">{% for s in secs %}<button role="tab" id="t-{{ forloop.index }}" aria-selected="{% if forloop.first %}true{% else %}false{% endif %}" aria-controls="p-{{ forloop.index }}">{{ s.nombre }}</button>{% endfor %}</div>
+          {% for s in secs %}<div class="panel" id="p-{{ forloop.index }}" role="tabpanel" aria-labelledby="t-{{ forloop.index }}"{% unless forloop.first %} hidden{% endunless %}><div class="grps">{% for g in s.grupos %}<div class="grp"><h3>{{ g.titulo }}</h3>{% if g.nota and g.nota != "" %}<p>{{ g.nota }}</p>{% endif %}<ul>{% for p in g.productos %}<li>{{ p }}</li>{% endfor %}</ul></div>{% endfor %}</div></div>
           {% endfor %}
           <p class="grupo">{{ site.data.textos.grupos_carta }}</p></div>
         </div>

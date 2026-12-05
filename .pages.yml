@@ -43,6 +43,7 @@ content:
         list: true
         fields:
           - { name: nombre, label: Nombre de la pestaña, type: string }
+          - { name: oculta, label: "Ocultar esta pestaña (no sale en la web)", type: boolean }
           - name: grupos
             label: Grupos
             type: object

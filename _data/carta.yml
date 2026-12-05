@@ -53,6 +53,25 @@ secciones:
           - "Absolut"
           - "Licor 43"
           - "Baileys"
+  - nombre: "Cócteles"
+    # Oculta hasta el lanzamiento de enero 2027. Al lanzar: oculta false y quitar el grupo Spritz de "Para compartir".
+    oculta: true
+    grupos:
+      - titulo: "Clásicos"
+        nota: ""
+        productos:
+          - "Pornstar Martini"
+          - "Margarita"
+          - "Mojito"
+          - "Espresso Martini"
+          - "Bloody Mary"
+      - titulo: "Spritz"
+        nota: ""
+        productos:
+          - "Aperol Spritz"
+          - "Bellini Spritz"
+          - "Orange Spritz"
+          - "Lemon Spritz"
   - nombre: "Cervezas"
     grupos:
       - titulo: "De grifo"
