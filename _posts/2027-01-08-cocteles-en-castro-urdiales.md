@@ -35,6 +35,8 @@ Son largos, ligeros y muy buenos para empezar la tarde, sobre todo los sábados 
 
 Porque nos lo pedíais. Cada vez más grupos llegaban preguntando por un Pornstar o un Mojito, y no queríamos hacerlo a medias. Con los cócteles mantenemos lo que nos define: **producto bueno, servicio cuidado y un sitio para desconectar con tu gente**. Y sí, el karaoke, las máquinas arcade y el futbolín siguen donde estaban.
 
+Puedes ver todos los cócteles y el resto de la bebida en [nuestra carta](/#carta).
+
 ## Cuándo venir
 
 Estamos abiertos los **viernes de 18:00 a 3:00**, los **sábados de 17:00 a 4:00** y los **domingos de 17:00 a 23:00**, en la Calle La Rúa 20, a un paso del puerto de Castro Urdiales.
