@@ -37,6 +37,8 @@ En nuestra carta las agrupamos así:
 - **Selección:** Bombay Sapphire, Brockmans, Bulldog, Mombasa, Nordés y Bilbao Gin. El punto ideal entre calidad y variedad.
 - **Clásicas:** Puerto de Indias, Beefeater, Tanqueray y Seagram's.
 
+Las tienes todas en [nuestra carta](/#carta), junto al ron, el whisky y el resto de copas.
+
 ¿Aún no lo tienes claro? Dinos qué te suele gustar y te recomendamos una. Para eso estamos.
 
 ## Dónde probarlas

@@ -38,6 +38,6 @@ Cada ginebra tiene sus botánicos, y el adorno sirve para potenciarlos, no para 
 
 ## Ven a probarlo
 
-Todo esto no sirve de nada si no se nota en el vaso. Pásate cualquier fin de semana por La Rúa, pide tu ginebra favorita (o déjate recomendar) y juzga tú mismo. Estamos en la **Calle La Rúa 20, Castro Urdiales**, los **viernes de 18:00 a 3:00**, los **sábados de 17:00 a 4:00** y los **domingos de 17:00 a 23:00**.
+Todo esto no sirve de nada si no se nota en el vaso. Pásate cualquier fin de semana por La Rúa, pide tu ginebra favorita de [nuestra carta](/#carta) (o déjate recomendar) y juzga tú mismo. Estamos en la **Calle La Rúa 20, Castro Urdiales**, los **viernes de 18:00 a 3:00**, los **sábados de 17:00 a 4:00** y los **domingos de 17:00 a 23:00**.
 
 Desconecta. Canta. Brinda. Y que sea con una copa bien servida.
