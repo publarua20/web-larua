@@ -1,0 +1,26 @@
+---
+layout: null
+title: Bien servido
+---
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+{% if site.en_construccion or site.posts.size == 0 %}<meta name="robots" content="noindex">{% endif %}
+<title>Bien servido: el blog de Pub La Rúa en Castro Urdiales</title>
+<meta name="description" content="Cócteles, gin tonic y ginebras: lo que servimos en Pub La Rúa, en el casco antiguo de Castro Urdiales, y cómo lo servimos.">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}">
+<meta name="theme-color" content="#1b2142">
+<meta property="og:title" content="Bien servido · Pub La Rúa">
+<meta property="og:image" content="{{ '/assets/compartir.jpg' | absolute_url }}">
+<link rel="stylesheet" href="{{ '/assets/fuentes/fuentes.css' | relative_url }}">
+{% include estilo-blog.html %}
+</head><body><div class="w">
+{% include cabecera-blog.html %}
+<p class="kicker">El blog de La Rúa</p>
+<h1>Bien servido</h1>
+<p>Lo que servimos en La Rúa y cómo lo servimos: cócteles, gin tonic, ginebras y todo lo que hay detrás de una copa bien hecha. Un artículo nuevo cada mes.</p>
+{% if site.posts.size > 0 %}<ul class="lista">{% for p in site.posts %}<li><span class="kicker">{% assign m = p.date | date: "%-m" | minus: 1 %}{{ p.date | date: "%-d" }} de {{ site.data.meses[m] }} de {{ p.date | date: "%Y" }}</span><a href="{{ p.url | relative_url }}">{{ p.title }}</a><p>{{ p.description }}</p></li>{% endfor %}</ul>
+{% else %}<p><b>Primer artículo en enero.</b> Síguenos en <a href="https://www.instagram.com/{{ site.data.contacto.instagram }}/">Instagram</a> para no perdértelo.</p>{% endif %}
+{% include pie-blog.html %}
+</div>{% include goatcounter.html %}</body></html>

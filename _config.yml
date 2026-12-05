@@ -4,6 +4,8 @@ lang: es
 # Mientras se termina el diseño, Google no la indexa. Cambiar a false al lanzar.
 en_construccion: false
 url: "https://publarua.es"
+# Blog "Bien servido": artículos en _posts. published: false = borrador (no sale en la web).
+permalink: /bien-servido/:title/
 plugins:
   - jekyll-sitemap
 exclude:
@@ -11,3 +13,6 @@ exclude:
   - .pages.yml
 # Estadísticas sin cookies (GoatCounter). Poner el código de la cuenta, p. ej. "publarua". Vacío = desactivado.
 goatcounter: ""
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: articulo }

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+{% if site.en_construccion %}<meta name="robots" content="noindex">{% endif %}
+<title>{{ page.title }} · Pub La Rúa</title>
+<meta name="description" content="{{ page.description | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url }}">
+<link rel="icon" href="{{ '/assets/favicon.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/apple-touch-icon.png' | relative_url }}">
+<meta name="theme-color" content="#1b2142">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Pub La Rúa">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ page.url | absolute_url }}">
+<meta property="og:image" content="{{ page.imagen | default: '/assets/compartir.jpg' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="{{ '/assets/fuentes/fuentes.css' | relative_url }}">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"datePublished":"{{ page.date | date_to_xmlschema }}","dateModified":"{{ page.last_modified_at | default: page.date | date_to_xmlschema }}","inLanguage":"es-ES","mainEntityOfPage":"{{ page.url | absolute_url }}","image":"{{ page.imagen | default: '/assets/compartir.jpg' | absolute_url }}","author":{"@type":"Organization","name":"Pub La Rúa","url":"{{ '/' | absolute_url }}"},"publisher":{"@type":"Organization","name":"Pub La Rúa","logo":{"@type":"ImageObject","url":"{{ '/assets/logo-simbolo.png' | absolute_url }}"}},"about":{"@type":"BarOrPub","name":"Pub La Rúa","address":{"@type":"PostalAddress","streetAddress":"{{ site.data.contacto.direccion }}","addressLocality":"Castro Urdiales","postalCode":"39700","addressRegion":"{{ site.data.contacto.provincia }}","addressCountry":"ES"}}}
+</script>
+{% include estilo-blog.html %}
+</head><body><div class="w">
+{% include cabecera-blog.html %}
+<article>
+<p class="kicker"><a href="{{ '/bien-servido/' | relative_url }}">Bien servido</a> · <time datetime="{{ page.date | date_to_xmlschema }}">{% assign m = page.date | date: "%-m" | minus: 1 %}{{ page.date | date: "%-d" }} de {{ site.data.meses[m] }} de {{ page.date | date: "%Y" }}</time></p>
+<h1>{{ page.title }}</h1>
+{{ content }}
+</article>
+<aside class="cta">
+<p><b>¿Venís en grupo?</b> Reserva tu cumpleaños, despedida o quedada por WhatsApp.</p>
+<a class="btn" href="https://wa.me/34{{ site.data.contacto.whatsapp | remove: ' ' }}?text=Hola%2C%20quiero%20reservar%20en%20La%20R%C3%BAa" target="_blank" rel="noopener">Reservar por WhatsApp</a>
+</aside>
+{% assign otros = site.posts | where_exp: "p", "p.url != page.url" %}{% if otros.size > 0 %}
+<nav class="mas"><h2>Más de Bien servido</h2><ul>{% for p in otros limit: 3 %}<li><a href="{{ p.url | relative_url }}">{{ p.title }}</a></li>{% endfor %}</ul></nav>{% endif %}
+{% include pie-blog.html %}
+</div>{% include goatcounter.html %}</body></html>

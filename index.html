@@ -335,7 +335,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
   <div class="wrap">
     <a class="brand" href="#inicio" aria-label="Pub La Rúa, inicio"><img src="{{ '/assets/logo-simbolo.png' | relative_url }}" alt=""><span>LA RÚA</span></a>
     <nav aria-label="Secciones">
-      <a href="#plan">El plan</a><a href="#carta">Carta</a><a href="#celebra">Celebra</a><a href="#donde">Horario</a>
+      <a href="#plan">El plan</a><a href="#carta">Carta</a><a href="#celebra">Celebra</a><a href="#donde">Horario</a>{% if site.posts.size > 0 %}<a href="{{ '/bien-servido/' | relative_url }}">Blog</a>{% endif %}
     </nav>
     <a class="btn btn-gold" href="https://wa.me/34{{ site.data.contacto.whatsapp | remove: ' ' }}?text=Hola%2C%20quiero%20reservar%20en%20La%20R%C3%BAa" target="_blank" rel="noopener">Reservar</a>
   </div>
