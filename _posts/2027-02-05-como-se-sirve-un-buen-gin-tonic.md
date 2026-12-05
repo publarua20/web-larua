@@ -2,7 +2,7 @@
 title: "Cómo se sirve un buen gin tonic: hielo, copa balón y la medida justa"
 description: "Qué hace que un gin tonic esté bien servido y cómo lo hacemos en Pub La Rúa, en Castro Urdiales: el hielo, la copa balón, la tónica y la medida."
 date: 2027-02-05 18:00:00 +0100
-published: false
+published: true
 ---
 Un gin tonic parece lo más sencillo del mundo: ginebra, tónica y hielo. Pero todos hemos tomado alguno aguado, sin burbuja o que sabía a vaso. La diferencia entre una copa normal y una **copa bien servida** está en cuatro detalles. Te contamos cuáles son y cómo los cuidamos en La Rúa, en el casco antiguo de Castro Urdiales.
 

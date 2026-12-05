@@ -2,7 +2,7 @@
 title: "Llegan los cócteles a La Rúa: nuestra carta de cócteles en Castro Urdiales"
 description: "Pornstar Martini, Margarita, Mojito, Espresso Martini, Bloody Mary y cuatro spritz. Así es la nueva carta de cócteles de Pub La Rúa, en el casco antiguo de Castro Urdiales."
 date: 2027-01-08 18:00:00 +0100
-published: false
+published: true
 ---
 Desde 2020 en La Rúa nos hemos tomado en serio una cosa: que lo que llega a tu mano esté bien servido. Marcas premium, buen hielo y copa balón. Este enero damos un paso más y estrenamos **carta de cócteles** en nuestro pub de la Calle La Rúa, en pleno casco antiguo de Castro Urdiales.
 
@@ -10,13 +10,13 @@ No queríamos una carta eterna de cincuenta nombres que nadie pide. Hemos elegid
 
 ## Los clásicos
 
-**Pornstar Martini.** El cóctel más pedido de los últimos años, y por algo. Vodka de vainilla, maracuyá y lima, servido en copa fría y con su chupito de espumoso al lado para ir alternando. Dulce, ácido y muy fácil de beber.
+**Pornstar Martini.** El cóctel más pedido de los últimos años, y por algo. Vodka de vainilla, maracuyá y lima, servido en copa fría y con su chupito de cava al lado para ir alternando. Dulce, ácido y muy fácil de beber.
 
 **Margarita.** Tequila, licor de naranja y lima recién exprimida, con el borde de la copa con sal. Fresca, directa y perfecta para arrancar la noche.
 
 **Mojito.** Ron blanco, hierbabuena, lima, azúcar y soda, con mucho hielo. El de toda la vida, pero bien hecho: la hierbabuena se trabaja sin romperla, para que suelte aroma y no amargor.
 
-**Espresso Martini.** Vodka, licor de café y café espresso. Tiene esa capa de espuma arriba que le da su gracia, y es el cóctel ideal para la sobremesa o para cuando la noche pide un segundo aire.
+**Espresso Martini.** Vodka, licor de café y café, agitado con hielo hasta que sale esa capa de espuma arriba que le da su gracia. Es el cóctel ideal para la sobremesa o para cuando la noche pide un segundo aire.
 
 **Bloody Mary.** Vodka, zumo de tomate, limón y su punto de especias. Salado, picante a tu gusto y con mucho carácter. Un clásico para quien no quiere nada dulce.
 

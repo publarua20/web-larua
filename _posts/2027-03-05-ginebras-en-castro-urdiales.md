@@ -2,7 +2,7 @@
 title: "Las ginebras de La Rúa: cuál pedir según lo que te guste"
 description: "Guía de las ginebras de Pub La Rúa en Castro Urdiales: premium, selección y clásicas, todas con tónica Schweppes y en copa balón. Cuál elegir según tu gusto."
 date: 2027-03-05 18:00:00 +0100
-published: false
+published: true
 ---
 En la barra de La Rúa hay catorce ginebras, y es normal que la pregunta más repetida de la noche sea: *"¿Y cuál me pongo?"*. Aquí va nuestra guía rápida, para que la próxima vez que vengas a nuestro pub de Castro Urdiales sepas exactamente qué pedir. Todas se sirven con **tónica Schweppes, mucho hielo y en copa balón**.
 
