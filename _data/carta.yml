@@ -65,6 +65,7 @@ secciones:
           - "Alhambra Reserva 1925"
           - "Alhambra Reserva Roja"
           - "Mahou 5 Estrellas"
+          - "Leffe Brune"
           - "Mahou Sin Gluten"
       - titulo: "Sin alcohol"
         nota: ""
@@ -78,6 +79,7 @@ secciones:
           - "Verdejo"
           - "Albariño"
           - "Velmo crianza"
+          - "Moscato"
       - titulo: "Cava"
         nota: ""
         productos:
