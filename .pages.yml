@@ -3,6 +3,19 @@ media:
   input: assets/fotos
   output: /assets/fotos
 content:
+  - name: blog
+    label: Blog "Bien servido"
+    type: collection
+    path: _posts
+    filename: "{year}-{month}-{day}-{primary}.md"
+    view:
+      fields: [title, date, published]
+    fields:
+      - { name: title, label: Título, type: string, required: true }
+      - { name: description, label: "Resumen para Google (máx. 160 caracteres)", type: text }
+      - { name: date, label: Fecha de publicación, type: date, options: { time: true } }
+      - { name: published, label: "Publicado (si está apagado es un borrador)", type: boolean, default: false }
+      - { name: body, label: Texto, type: rich-text }
   - name: avisos
     label: Avisos
     type: file
