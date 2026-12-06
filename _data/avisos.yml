@@ -1,4 +1,6 @@
 # Avisos que salen arriba en la web. Solo se muestran los que están activos.
 lista:
+  - texto: "Hoy domingo, víspera de festivo, abrimos de 17:00 a 3:00"
+    activo: true
   - texto: "Este sábado cerramos a las 2:00"
     activo: false
