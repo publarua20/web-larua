@@ -63,6 +63,7 @@ h1,h2,h3{font-family:var(--display);font-weight:300;text-wrap:balance;margin:0}
 footer .wrap.legal-links{display:flex;flex-direction:row;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:6px 20px;padding-top:18px;margin-top:22px;border-top:1px solid var(--line);font-size:.8rem;color:var(--muted)}
 .legal-links a{color:var(--muted);text-decoration:none}.legal-links a:hover{color:var(--gold)}.legal-links span{margin-left:auto}
 @media (max-width:860px){.legal-links span{margin-left:0;width:100%}}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}.blog-card{display:block;text-decoration:none;border:1px solid var(--line);border-radius:22px;padding:26px 28px;background:var(--navy-2);transition:border-color .2s}.blog-card:hover{border-color:var(--gold)}.blog-card small{font-family:var(--display);font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}.blog-card h3{font-size:1.35rem;line-height:1.25;margin:10px 0 8px;color:var(--ink)}.blog-card p{margin:0;color:var(--muted);font-size:.98rem}.blog-more{display:inline-block;margin-top:22px;color:var(--gold);font-family:var(--display);letter-spacing:.18em;text-transform:uppercase;font-size:.8rem;text-decoration:none}
 .eyebrow{font-family:var(--display);font-size:.78rem;letter-spacing:.34em;text-transform:uppercase;color:var(--gold);font-weight:600}
 
 /* Barra superior */
@@ -499,6 +500,16 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
     </div>
   </section>
 
+  {% if site.posts.size > 0 %}<section id="blog">
+    <div class="wrap">
+      <div class="head rv">
+        <div><div class="eyebrow">Bien servido · El blog</div><h2>Lo último de La Rúa</h2></div>
+      </div>
+      <div class="blog-grid rv">{% for p in site.posts limit: 2 %}<a class="blog-card" href="{{ p.url | relative_url }}"><small>{% assign m = p.date | date: "%-m" | minus: 1 %}{{ p.date | date: "%-d" }} de {{ site.data.meses[m] }}</small><h3>{{ p.title }}</h3><p>{{ p.description }}</p></a>{% endfor %}</div>
+      <a class="blog-more" href="{{ '/bien-servido/' | relative_url }}">Ver todos los artículos →</a>
+    </div>
+  </section>{% endif %}
+
   <section id="preguntas">
     <div class="wrap">
       <div class="head rv">
@@ -539,7 +550,7 @@ footer .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:spac
       {% if site.data.contacto.facebook != "" %}<a href="{{ site.data.contacto.facebook }}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v8h4v-8h3l1-4h-4V8Z"/></svg>Facebook</a>{% endif %}
     </div>
   </div>
-  {% if site.data.legal.titular != "" %}<div class="wrap legal-links"><a href="{{ '/aviso-legal/' | relative_url }}">Aviso legal</a><a href="{{ '/privacidad/' | relative_url }}">Privacidad</a><a href="{{ '/cookies/' | relative_url }}">Cookies</a><span>© {{ site.time | date: "%Y" }} {{ site.data.legal.titular }}</span></div>{% endif %}
+  {% if site.data.legal.titular != "" %}<div class="wrap legal-links"><a href="{{ '/bien-servido/' | relative_url }}">Blog</a><a href="{{ '/aviso-legal/' | relative_url }}">Aviso legal</a><a href="{{ '/privacidad/' | relative_url }}">Privacidad</a><a href="{{ '/cookies/' | relative_url }}">Cookies</a><span>© {{ site.time | date: "%Y" }} {{ site.data.legal.titular }}</span></div>{% endif %}
 </footer>
 
 
