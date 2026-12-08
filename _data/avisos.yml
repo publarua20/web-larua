@@ -1,6 +1,6 @@
 # Avisos que salen arriba en la web. Solo se muestran los que están activos.
 lista:
   - texto: "Puente de diciembre: domingo 6 abierto hasta las 3:00 y lunes 7, de 18:00 a 3:00"
-    activo: true
+    activo: false
   - texto: "Este sábado cerramos a las 2:00"
     activo: false
