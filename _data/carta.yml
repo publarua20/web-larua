@@ -54,7 +54,7 @@ secciones:
           - "Licor 43"
           - "Baileys"
   - nombre: "Cócteles"
-    # Oculta hasta el lanzamiento de enero 2027. Al lanzar: oculta false y quitar el grupo Spritz de "Para compartir".
+    # Oculta hasta el lanzamiento de enero 2027. Al lanzar: oculta false y quitar el grupo Spritz de "Spritz y clásicos".
     oculta: true
     grupos:
       - titulo: "Clásicos"
@@ -103,7 +103,7 @@ secciones:
         nota: ""
         productos:
           - "Cava Mistinguett"
-  - nombre: "Para compartir"
+  - nombre: "Spritz y clásicos"
     grupos:
       - titulo: "Spritz"
         nota: ""
@@ -111,7 +111,7 @@ secciones:
           - "Bellini"
           - "Lemon"
           - "Orange"
-      - titulo: "Y para la mesa"
+      - titulo: "Clásicos"
         nota: ""
         productos:
           - "Vermut"
