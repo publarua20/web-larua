@@ -28,6 +28,7 @@ secciones:
       - titulo: "Ron"
         nota: "Con Coca-Cola o solo"
         productos:
+          - "Zacapa 23"
           - "Havana Club 7"
           - "Legendario"
           - "Santa Teresa"
