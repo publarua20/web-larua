@@ -100,9 +100,10 @@ secciones:
           - "Albariño"
           - "Velmo crianza"
           - "Moscato"
-      - titulo: "Cava"
+      - titulo: "Cava y espumosos"
         nota: ""
         productos:
+          - "Raventós i Blanc Blanc de Blancs: copa o botella"
           - "Cava Mistinguett"
   - nombre: "Spritz y clásicos"
     grupos:
