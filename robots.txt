@@ -3,4 +3,5 @@ layout: null
 ---
 User-agent: *
 {% if site.en_construccion %}Disallow: /{% else %}Allow: /
+Disallow: /media-redes/
 Sitemap: {{ "/sitemap.xml" | absolute_url }}{% endif %}
