@@ -1,7 +1,7 @@
 # Avisos que salen arriba en la web. Solo se muestran los que están activos.
 lista:
   - texto: "Hoy domingo 20 de diciembre, cerrado"
-    activo: true
+    activo: false
   - texto: "Navidad: 24 y 25 dic de 17:00 a 22:00 · 31 dic de 18:00 a 22:00 · 1 ene de 00:30 a 4:30"
     activo: true
   - texto: "Puente de diciembre: domingo 6 abierto hasta las 3:00 y lunes 7, de 18:00 a 3:00"
