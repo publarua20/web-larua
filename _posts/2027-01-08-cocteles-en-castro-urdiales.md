@@ -6,21 +6,21 @@ published: true
 ---
 Desde 2020 en La Rúa nos hemos tomado en serio una cosa: que lo que llega a tu mano esté bien servido. Marcas premium, buen hielo y copa balón. Este enero damos un paso más y estrenamos **carta de cócteles** en nuestro pub de la Calle La Rúa, en pleno casco antiguo de Castro Urdiales.
 
-No queríamos una carta eterna de cincuenta nombres que nadie pide. Hemos elegido **once cócteles**: los clásicos que de verdad apetecen un viernes por la noche, hechos como se tienen que hacer.
+No queríamos una carta eterna de cincuenta nombres que nadie pide. Hemos elegido **once cócteles**: los clásicos que de verdad apetecen un viernes por la noche, medidos siempre igual, para que sepan igual los prepare quien los prepare.
 
 ## Los clásicos
 
-**Pornstar Martini.** El cóctel más pedido de los últimos años, y por algo. Vodka de vainilla, maracuyá y lima, servido en copa fría y con su chupito de cava al lado para ir alternando. Dulce, ácido y muy fácil de beber.
+**Pornstar Martini.** El cóctel más pedido de los últimos años, y por algo. Vodka y maracuyá, agitado y servido en copa, con su chupito de cava al lado para ir alternando. Dulce, ácido y muy fácil de beber.
 
-**Margarita.** Tequila, licor de naranja y lima recién exprimida, con el borde de la copa con sal. Fresca, directa y perfecta para arrancar la noche.
+**Margarita.** Tequila y triple seco, agitada con hielo y con el borde de la copa con sal y su lima. Fresca, directa y perfecta para arrancar la noche.
 
-**Mojito.** Ron blanco, hierbabuena, lima, azúcar y soda, con mucho hielo. El de toda la vida, pero bien hecho: la hierbabuena se trabaja sin romperla, para que suelte aroma y no amargor.
+**Mojito.** Ron blanco con mucho hielo, soda, hierbabuena y lima. El de toda la vida, refrescante y para beber sin prisa.
 
-**Espresso Martini.** Vodka, licor de café y café, agitado con hielo hasta que sale esa capa de espuma arriba que le da su gracia. Es el cóctel ideal para la sobremesa o para cuando la noche pide un segundo aire.
+**Espresso Martini.** Vodka y café, agitado fuerte hasta que sale esa capa de espuma arriba que le da su gracia, con tres granos de café encima. Ideal para cuando la noche pide un segundo aire.
 
-**Bloody Mary.** Vodka, zumo de tomate, limón y su punto de especias. Salado, picante a tu gusto y con mucho carácter. Un clásico para quien no quiere nada dulce.
+**Bloody Mary.** Vodka y tomate con su punto de especias, servido con apio y limón. Salado, con carácter y para quien no quiere nada dulce.
 
-**Moscow Mule.** Vodka, ginger beer y lima, con mucho hielo. Refrescante, con el picor justo del jengibre, y de los más fáciles de beber de la carta.
+**Moscow Mule.** Vodka, lima y ginger beer, con mucho hielo. Refrescante, con el picor justo del jengibre.
 
 **Vermut preparado.** Nuestro vermut de siempre, preparado como cóctel en la barra. Para la hora del aperitivo o para empezar la tarde con algo suave.
 
